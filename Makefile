@@ -1,5 +1,5 @@
 # Development commands in containers
-.PHONY: build install compile test format audit web setup sh clean clean-npm submodule wasm-link wasm-unlink vendor docs
+.PHONY: build install compile test format audit bump web setup sh clean clean-npm submodule wasm-link wasm-unlink vendor docs
 
 # Colors when run in terminal
 TTY := $(shell [ -t 0 ] && echo -t)
@@ -35,6 +35,10 @@ format: node_modules/.package-lock.json
 audit: node_modules/.package-lock.json
 	test ! -L node_modules/glslang-wasm || rm node_modules/glslang-wasm
 	$(RUN) $(NODE) sh -c 'npm audit fix && npm audit --audit-level=moderate'
+
+# Bump deps to latest minors in package.json
+bump:
+	$(RUN) $(NODE) npm update --save
 
 # Serve preview of FILE at localhost:8080 without VS Code
 web: node_modules/.package-lock.json
