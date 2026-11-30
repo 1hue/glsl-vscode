@@ -14,7 +14,7 @@
 			}
 		],
 		"modified": "Modified by 1hue (glsl-vscode), 2026: converted from reStructuredText to JSON and Markdown; markup simplified. Built-in function descriptions are adapted by Godot from the Khronos OpenGL reference pages (https://registry.khronos.org/OpenGL-Refpages/gl4/).",
-		"commit": "4b22866ffab240404ffa3d5da43cd6590b0e2324"
+		"commit": "db12ba40ccc5fcab6dbc4e39935f5a2e74d6ee5c"
 	},
 	"functions": {
 		"radians": [
@@ -4937,6 +4937,30 @@
 				"stage": "light"
 			}
 		],
+		"LIGHT_IS_AREA": [
+			{
+				"decl": "in bool LIGHT_IS_AREA",
+				"doc": "`true` if this pass is an class_AreaLight3D.",
+				"shaderType": "spatial",
+				"stage": "light"
+			}
+		],
+		"LIGHT_AREA_DIFFUSE_MULTIPLIER": [
+			{
+				"decl": "in vec3 LIGHT_AREA_DIFFUSE_MULTIPLIER",
+				"doc": "Diffuse multiplier for class_AreaLight3D. Use it to scale the light's diffuse contribution.",
+				"shaderType": "spatial",
+				"stage": "light"
+			}
+		],
+		"LIGHT_AREA_SPECULAR_MULTIPLIER": [
+			{
+				"decl": "in vec3 LIGHT_AREA_SPECULAR_MULTIPLIER",
+				"doc": "Specular multiplier for class_AreaLight3D. Use it to scale the light's specular contribution.",
+				"shaderType": "spatial",
+				"stage": "light"
+			}
+		],
 		"ATTENUATION": [
 			{
 				"decl": "in float ATTENUATION",
@@ -5709,30 +5733,6 @@
 				"doc": "Texture streaming level of detail.",
 				"shaderType": "spatial",
 				"stage": "fragment"
-			}
-		],
-		"LIGHT_IS_AREA": [
-			{
-				"decl": "in bool LIGHT_IS_AREA",
-				"doc": "`true` if the light is an area light.",
-				"shaderType": "spatial",
-				"stage": "light"
-			}
-		],
-		"LIGHT_AREA_DIFFUSE_MULTIPLIER": [
-			{
-				"decl": "in vec3 LIGHT_AREA_DIFFUSE_MULTIPLIER",
-				"doc": "Diffuse multiplier of area light.",
-				"shaderType": "spatial",
-				"stage": "light"
-			}
-		],
-		"LIGHT_AREA_SPECULAR_MULTIPLIER": [
-			{
-				"decl": "in vec3 LIGHT_AREA_SPECULAR_MULTIPLIER",
-				"doc": "Specular multiplier of area light.",
-				"shaderType": "spatial",
-				"stage": "light"
 			}
 		]
 	},
