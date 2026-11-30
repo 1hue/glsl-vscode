@@ -11,7 +11,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-  # Doc sources - docs.yml regenerates data/*.json on bumps
+  # Doc sources - docs.yml regenerates data/*.json and grammars on bumps
   - package-ecosystem: gitsubmodule
     directory: /
     schedule:

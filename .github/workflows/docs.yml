@@ -1,4 +1,4 @@
-# Regenerate data/*.json on Dependabot submodule bumps
+# Regenerate data/*.json and grammars on Dependabot submodule bumps
 name: Docs
 
 on: pull_request
@@ -36,7 +36,7 @@ jobs:
           NAME: ${{ github.actor }}
           EMAIL: ${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com
         run: |
-          git add data
+          git add data syntaxes
           git diff --cached --quiet && exit 0
           git -c user.name="$NAME" -c user.email="$EMAIL" commit -m 'Regenerate docs'
           git push
