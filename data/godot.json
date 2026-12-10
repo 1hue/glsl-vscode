@@ -14,7 +14,7 @@
 			}
 		],
 		"modified": "Modified by 1hue (glsl-vscode), 2026: converted from reStructuredText to JSON and Markdown; markup simplified. Built-in function descriptions are adapted by Godot from the Khronos OpenGL reference pages (https://registry.khronos.org/OpenGL-Refpages/gl4/).",
-		"commit": "db12ba40ccc5fcab6dbc4e39935f5a2e74d6ee5c"
+		"commit": "31156ba49f7c2f54d8b27eedf37d024fafe96744"
 	},
 	"functions": {
 		"radians": [
@@ -4879,10 +4879,10 @@
 				"stage": "fragment"
 			}
 		],
-		"STREAMING_UV": [
+		"STREAMING_LOD": [
 			{
-				"decl": "out vec2 STREAMING_UV",
-				"doc": "The texture coordinates used to sample streamed textures, for texture streaming feedback. Only needs to be written to if the shader samples streamed textures with coordinates other than `UV`, such as a triplanar or world-space projection. Defaults to `UV`.",
+				"decl": "out float STREAMING_LOD",
+				"doc": "If written to, sets the LOD level requested for texture streaming instead of computing it from `UV`. Expressed for a 4096×4096 texture. Use when sampling streamed textures with coordinates other than `UV`, such as a triplanar or world-space projection.",
 				"shaderType": "spatial",
 				"stage": "fragment"
 			}
@@ -5725,14 +5725,6 @@
 				"doc": "Inverse of camera exposure normalization.",
 				"shaderType": "spatial",
 				"stage": "global"
-			}
-		],
-		"STREAMING_LOD": [
-			{
-				"decl": "out float STREAMING_LOD",
-				"doc": "Texture streaming level of detail.",
-				"shaderType": "spatial",
-				"stage": "fragment"
 			}
 		]
 	},
