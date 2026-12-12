@@ -234,7 +234,7 @@
 	},
 	"devDependencies": {
 		"@asciidoctor/core": "^4.4.0",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"@types/three": "^0.187.0",
 		"@types/vscode": "~1.82.0",
 		"@vscode/vsce": "^4.1.1",
@@ -247,7 +247,7 @@
 	},
 	"dependencies": {
 		"@vscode/codicons": "^0.0.46-24",
-		"glslang-wasm": "^1.1.1",
+		"glslang-wasm": "^1.2.1",
 		"three": "^0.187.0"
 	}
 }
