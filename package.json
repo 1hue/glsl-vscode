@@ -248,6 +248,6 @@
 	"dependencies": {
 		"@vscode/codicons": "^0.0.46-24",
 		"glslang-wasm": "^1.2.2",
-		"three": "^0.187.0"
+		"three": "^0.188.0"
 	}
 }
